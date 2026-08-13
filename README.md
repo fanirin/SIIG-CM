@@ -102,8 +102,6 @@ Générer un secret JWT robuste avec :
 openssl rand -hex 32
 ```
 
-Le fichier `.env` contient des secrets locaux et ne doit jamais être envoyé sur
-GitHub. Il est déjà exclu par `.gitignore`.
 
 ### 4. Installer les dépendances
 
